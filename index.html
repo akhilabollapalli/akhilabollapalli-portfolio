@@ -4,23 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Nair's Portfolio</title>
-  <meta name="description" content="Portfolio of Nitin Nair, Java Full Stack Developer, showcasing projects, skills, and experience.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhila's Portfolio</title>
+  <meta name="description" content="Portfolio of Akhila Bollapalli, Java Full Stack Developer, showcasing projects, skills, and experience.">
 
-
-  <!--
-    - favicon
-  -->
+  <!-- favicon -->
   <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon">
 
-  <!--
-    - custom css link
-  -->
+  <!-- custom css link -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!--
-    - google font link
-  -->
+  <!-- google font link -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -28,39 +22,29 @@
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
+  <!-- #MAIN -->
   <main>
 
-    <!--
-      - #SIDEBAR
-    -->
-
+    <!-- #SIDEBAR -->
     <aside class="sidebar" data-sidebar>
-
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src=".\assets\images\profile.png" alt="NitinNair" width="80">
+          <img src="./assets/images/linkedin.png" alt="AkhilaImage" width="80">
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Nitin Nair">Nitin Nair</h1>
+          <h1 class="name" title="Akhila">Akhila Bollapalli</h1>
 
-          <p class="title">Java Full Stack developer</p>
+          <p class="title">Java Full Stack Developer</p>
 
           <div class="sidebar-buttons">
-  <a href="resume.pdf" class="resume-btn" download>Download Resume</a>
-</div>
-
-
+            <a href="assets/Akhila_Bollapalli_Resume.docx" class="resume-btn" download>Download Resume</a>
+          </div>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
           <span>Show Contacts</span>
-
           <ion-icon name="chevron-down"></ion-icon>
         </button>
 
@@ -73,77 +57,50 @@
         <ul class="contacts-list">
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Email</p>
-
-              <a href="mailto:kokkoorinitin@gmail.com" class="contact-link">kokkoorinitin@gmail.com</a>
+              <a href="mailto:akhilarb2@gmail.com" class="contact-link">akhilarb2@gmail.com</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="phone-portrait-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Phone</p>
-
-              <a href="tel:+19403316746" class="contact-link">+1 (940)-331-6746</a>
+              <a href="tel:+12018566556" class="contact-link">+1 (201) 856-6556</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="location-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Location</p>
-
-              <address>Dallas, TX, USA</address>
+              <address>Dallas, Texas, USA</address>
             </div>
-
           </li>
 
         </ul>
 
         <div class="separator"></div>
 
- 
-
       </div>
-
     </aside>
 
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
+    <!-- #main-content -->
     <div class="main-content">
 
-      <!--
-        - #NAVBAR
-      -->
-
+      <!-- #NAVBAR -->
       <nav class="navbar">
-
         <ul class="navbar-list">
-
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
+            <button class="navbar-link active" data-nav-link>About</button>
           </li>
 
           <li class="navbar-item">
@@ -151,828 +108,518 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Education</button>
+            <button class="navbar-link" data-nav-link>Technical Skills</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Projects</button>
+            <button class="navbar-link" data-nav-link>Education</button>
           </li>
+
+          <!-- <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Projects</button>
+          </li> -->
 
           <li class="navbar-item">
             <button class="navbar-link" data-nav-link>Contact</button>
           </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link="emptypage1">EmptyPage1</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link="emptypage2">EmptyPage2</button>
-          </li>
-
         </ul>
-
       </nav>
 
       <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const hamburger = document.querySelector('.hamburger');
-    const navbarList = document.querySelector('.navbar-list');
+        document.addEventListener('DOMContentLoaded', function () {
+          const hamburger = document.querySelector('.hamburger');
+          const navbarList = document.querySelector('.navbar-list');
+          if (hamburger && navbarList) {
+            hamburger.addEventListener('click', function () {
+              navbarList.classList.toggle('show');
+            });
+          }
+        });
+      </script>
 
-    hamburger.addEventListener('click', function() {
-      navbarList.classList.toggle('show');
-    });
-  });
-</script>
-
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
+      <!-- #ABOUT -->
       <article class="about active" data-page="about">
-
         <header>
           <h2 class="h2 article-title">About me</h2>
         </header>
 
-<section class="about-text">
-  <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-    <li>Java Full Stack Developer with <strong>5+ years</strong> of experience in designing, developing and deploying web applications.</li>
-    <li>Skilled in <strong>Java, Spring Boot, Hibernate, React, and RESTful APIs</strong>, with hands-on experience in <strong>microservices architecture</strong> and cloud platforms like <strong>AWS and Azure</strong>.</li>
-    <li>Focused on building scalable, high-performance applications, optimizing databases, integrating third-party services, and following <strong>clean code</strong> and <strong>DevOps</strong> best practices.</li>
-    <li>Experienced in implementing <strong>CI/CD pipelines</strong>, containerizing applications with <strong>Docker</strong>, and leveraging <strong>Kafka</strong> and <strong>Spring Security</strong> for resilient, secure, and real-time enterprise applications.</li>
-  </ul>
-</section>
-
-
-    <section class="skills-section">
-        <header>
-            <h2 class="h2 article-title">Skills</h2>
-        </header>
-
-        <!-- Languages & Frameworks -->
-        <h3>Languages & Frameworks</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\java.png" alt="Java"><span>Java (8,17)</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\python.png" alt="Python"><span>Python</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\react.png" alt="React.js"><span>React.js</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\spring_boot.png" alt="Spring Boot"><span>Spring Boot</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\hibernate.png" alt="Hibernate"><span>Spring Data JPA / Hibernate</span></div>
-        </div>
-
-        <!-- Backend & APIs -->
-        <h3>Backend & APIs</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\microservices.png" alt="Microservices"><span>Microservices Architecture</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\rest.png" alt="REST API"><span>RESTful APIs</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\swagger.png" alt="Swagger"><span>Swagger/OpenAPI</span></div>
-        </div>
-
-
-        <!-- Databases -->
-        <h3>Databases</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\oracle.png" alt="Oracle"><span>OracleDB</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\mysql.png" alt="MySQL"><span>MySQL</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\postgresql.png" alt="PostgreSQL"><span>PostgreSQL</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\mongodb.png" alt="MongoDB"><span>MongoDB</span></div>
-        </div>
-
-        <!-- Security -->
-        <h3>Security</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\spring-security.png" alt="Spring Security"><span>Spring Security</span></div>
-        </div>
-
-                <!-- Messaging & Event Processing -->
-        <h3>Messaging & Event Processing</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\kafka.png" alt="Kafka"><span>Kafka (Partitioning, Concurrency)</span></div>
-        </div>
-
-
-        <!-- Testing & QA -->
-        <h3>Testing & QA</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\junit.png" alt="JUnit"><span>JUnit</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\mockito.png" alt="Mockito"><span>Mockito</span></div>
-        </div>
-
-        <!-- CI/CD & Cloud/Containers -->
-        <h3>CI/CD & Cloud/Containers</h3>
-        <div class="skills-container">
-              <div class="skill-card"><img src=".\assets\images\tools\aws.png" alt="AWS"><span>AWS</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\jenkins.png" alt="Jenkins"><span>Jenkins</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\docker.png" alt="Docker"><span>Docker</span></div>
-        </div>
-
-        <!-- Version Control & Build Tools -->
-        <h3>Version Control & Build Tools</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\git.png" alt="Git"><span>Git / GitHub</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\maven.png" alt="Maven"><span>Maven</span></div>
-        </div>
-
-        <!-- Monitoring & Logging -->
-        <h3>Monitoring & Logging</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\kibana.png" alt="Kibana"><span>Kibana</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\grafana.png" alt="Grafana"><span>Grafana</span></div>
-        </div>
-
-        <!-- Project Management & Methodologies -->
-        <h3>Project Management & Methodologies</h3>
-        <div class="skills-container">
-            <div class="skill-card"><img src=".\assets\images\tools\jira.png" alt="JIRA"><span>JIRA</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\servicenow.png" alt="ServiceNow"><span>ServiceNow</span></div>
-            <div class="skill-card"><img src=".\assets\images\tools\agile.png" alt="Agile"><span>Agile (Scrum, Grooming, Backlog)</span></div>
-        </div>
-
-                <!-- Project Management & Methodologies -->
-        <h3>Tools</h3>
-        <div class="skills-container">
-         <div class="skill-card"><img src=".\assets\images\tools\copilot.png" alt="copilot"><span>Copilot</span></div>
-        <div class="skill-card"><img src=".\assets\images\tools\postman.png" alt="postman"><span>Postman</span></div>
-        <div class="skill-card"><img src=".\assets\images\tools\intellij.png" alt="intelliJ"><span>IntelliJ</span></div>
-        <div class="skill-card"><img src=".\assets\images\tools\eclipse.png" alt="eclipse"><span>Eclipse</span></div>
-         <div class="skill-card"><img src=".\assets\images\tools\visual_studio_code.png" alt="visualstudio"><span>Visual Studio</span></div>
-        </div>
-    </section>
-
-<style>
-.skills-section {
-    margin-top: 40px;
-    font-family: 'Helvetica', sans-serif;
-}
-
-.skills-section h3 {
-    margin-top: 30px;
-    color: var(--orange-yellow-crayola); /* Warm Coral */
-    text-align: left;
-    font-size: 1.5rem;
-    font-weight: 600;
-}
-
-.skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: flex-start;
-    margin-top: 20px;
-}
-
-.skill-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 120px; /* Reduced width */
-    padding: 10px;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    text-align: center;
-    background-color: #ffffff;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.skill-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.skill-card img {
-    width: 35px;
-    height: 35px;
-    margin-bottom: 10px;
-}
-
-.skill-card span {
-    font-weight: 700;
-    font-size: 13px;
-    color: #000000;
-    text-transform: capitalize;
-}
-
-/* If you have blog post items using similar styling */
-.blog-post-item {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.blog-post-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-</style>
-
+        <section class="about-text">
+          <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+            <li>
+              8+ years of Hands-on experience in developing <strong>scalable enterprise applications</strong> using <strong>Spring Boot microservices</strong> and <strong>RESTful APIs</strong>, ensuring modularity and high availability.
+            </li>
+            <li>
+              Proficient in front-end development using <strong>React.js</strong> and <strong>Angular</strong>, building responsive and interactive user interfaces with <strong>HTML5, CSS3,</strong> and <strong>TypeScript</strong>.
+            </li>
+            <li>
+              Expertise in integrating microservices with <strong>Apache Kafka</strong> and <strong>RabbitMQ</strong> for asynchronous, event-driven communication and real-time data processing.
+            </li>
+            <li>
+              Strong backend skills with <strong>Spring Data JPA</strong>, <strong>Hibernate ORM</strong>, and <strong>SQL/NoSQL databases</strong> like <strong>Oracle, PostgreSQL, MongoDB,</strong> and <strong>MySQL</strong>.
+            </li>
+            <li>
+              Implemented <strong>secure authentication and authorization</strong> using <strong>Spring Security</strong>, <strong>OAuth2</strong>, and <strong>JWT</strong> to protect sensitive data and APIs.
+            </li>
+            <li>
+              Automated build and deployment pipelines using <strong>Jenkins</strong>, <strong>GitLab CI</strong>, and <strong>Maven</strong>, enabling smooth continuous integration and delivery.
+            </li>
+            <li>
+              Containerized applications with <strong>Docker</strong> and orchestrated them using <strong>Kubernetes (EKS/AKS)</strong> to achieve efficient scaling and fault tolerance.
+            </li>
+            <li>
+              Deployed and managed applications on <strong>AWS</strong> and <strong>Azure</strong> cloud environments, leveraging services like <strong>EC2, S3, RDS, AKS,</strong> and <strong>Service Bus</strong>.
+            </li>
+            <li>
+              Applied <strong>Test-Driven Development (TDD)</strong> with <strong>JUnit</strong> and <strong>Mockito</strong> and integrated <strong>SonarQube</strong> for continuous code quality assurance.
+            </li>
+            <li>
+              Experienced in <strong>Agile/Scrum</strong> practices using <strong>JIRA</strong> for sprint planning, backlog refinement, and cross-functional collaboration throughout project lifecycles.
+            </li>
+          </ul> <!-- closed UL -->
+        </section>
 
       </article>
 
-      <!--
-        - #RESUME
-      -->
-
-     <article class="experience" data-page="experience">
-
+      <!-- #RESUME / EXPERIENCE -->
+      <article class="experience" data-page="experience">
         <header>
           <h2 class="h2 article-title">Experience</h2>
         </header>
 
- 
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Professional Experience</h3>
+          </div>
 
-<section class="timeline">
+          <ul class="timeline-list">
 
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="book-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Professional Experience</h3>
-  </div>
+            <!-- State Farm -->
+            <li class="timeline-item">
+              <img src="./assets/images/exp-edu/StateFarm.jpeg" alt="State Farm Logo" class="timeline-logo">
+              <h4 class="h4 timeline-item-title">Java Full Stack Developer</h4>
+              <span>State Farm</span><span>Feb 2023 – Present </span>
+              <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+                <li>Implemented <strong>microservices architecture</strong> using <strong>Spring Boot</strong> and <strong>RabbitMQ</strong> for scalable and fault-tolerant system design.</li>
+                <li>Built responsive <strong>React.js</strong> interfaces and optimized performance using <strong>Hooks</strong>, <strong>Axios</strong>, and <strong>Redux</strong> for dynamic UI rendering.</li>
+                <li>Developed <strong>RESTful APIs</strong> integrated with <strong>Spring Data JPA</strong> and <strong>MySQL</strong>, improving backend performance and modularity.</li>
+                <li>Containerized and deployed services using <strong>Docker</strong>, <strong>Kubernetes</strong>, and <strong>AWS (EC2, S3, RDS)</strong> for cloud scalability and reliability.</li>
+                <li>Integrated <strong>JUnit</strong>/<strong>Mockito</strong> testing with <strong>Jenkins</strong> CI/CD and <strong>SonarQube</strong> for continuous integration and code quality assurance.</li>
+                <li>Enhanced performance of backend APIs by optimizing <strong>Hibernate HQL queries</strong> and implementing <strong>Spring Caching</strong>, reducing response times by 30%.</li>
+                <li>Monitored and troubleshot production systems using <strong>Splunk</strong> and <strong>CA Introscope</strong>, improving application uptime and proactive issue resolution.</li>
+              </ul>
+            </li>
 
-  <ul class="timeline-list">
+            <!-- Optum -->
+            <li class="timeline-item">
+              <img src="./assets/images/exp-edu/Optum.jpeg" alt="Optum Logo" class="timeline-logo">
+              <h4 class="h4 timeline-item-title">Java Full Stack Developer</h4>
+              <span>Optum</span><span>June 2021 – Jan 2023 </span>
+              <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+                <li>Developed secure <strong>Spring Boot RESTful</strong> and <strong>GraphQL APIs</strong> with <strong>Spring Security</strong> and <strong>Thymeleaf</strong> for enterprise insurance applications.</li>
+                <li>Enhanced front-end systems using <strong>React.js</strong>, <strong>Node.js</strong>, and <strong>Express.js</strong> for dynamic data visualization and real-time updates.</li>
+                <li>Integrated <strong>RabbitMQ</strong> for asynchronous microservice communication and optimized <strong>MySQL</strong> stored procedures for faster data retrieval.</li>
+                <li>Deployed <strong>Spring Boot microservices</strong> on <strong>AWS</strong> using <strong>Docker</strong> and <strong>Kubernetes</strong>, ensuring high availability and scalability.</li>
+                <li>Automated builds and testing via <strong>Maven</strong>, <strong>JUnit</strong>, and <strong>SonarQube</strong>, maintaining 100% build stability across environments.</li>
+                <li>Developed <strong>Spring Boot filters</strong> and <strong>event listeners</strong> to manage request validation and centralized logging, improving traceability and compliance.</li>
+                <li>Implemented <strong>Dockerized deployment pipelines</strong> with <strong>Jenkins</strong> and <strong>SonarQube</strong>, cutting manual deployment effort by 40%.</li>
+              </ul>
+            </li>
 
-    <!--Full Stack Developer -->
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Java Full Stack Developer</h4>
-      <span>June 2024 – Present | </span>
-      <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-        <li>Developed and deployed scalable <strong>Spring Boot microservices</strong> and high-performance <strong>REST APIs</strong>, enhancing modularity, performance, and scalability.</li>
-        <li>Secured APIs using <strong>Spring Security (OAuth2/JWT)</strong> and implemented compliance-driven secure coding practices.</li>
-        <li>Designed and optimized <strong>Oracle</strong> database schemas and automated data workflows with <strong>Spring Batch</strong> for efficient processing.</li>
-        <li>Integrated <strong>Kafka</strong> for real-time event streaming and implemented fault-tolerant communication using <strong>Hystrix</strong> and <strong>Feign</strong>.</li>
-        <li>Containerized services with <strong>Docker</strong> and implemented automated <strong>CI/CD pipelines</strong> using <strong>Jenkins</strong>.</li>
-        <li>Ensured code quality with <strong>JUnit</strong>/<strong>Mockito</strong> (TDD practices) and collaborated in <strong>Agile sprints</strong> to deliver features on time.</li>
-        <li>Deployed features on <strong>AWS (EC2, S3)</strong> and resolved production issues by partnering with stakeholders to ensure system reliability.</li>
-      </ul>
-    </li>
+            <!-- Hobby Lobby -->
+            <li class="timeline-item">
+              <img src="./assets/images/exp-edu/Hobby Lobby.jpeg" alt="Hobby Lobby Logo" class="timeline-logo">
+              <h4 class="h4 timeline-item-title">Java Full Stack Developer</h4>
+              <span>Hobby Lobby</span><span>Dec 2019 – May 2021 </span>
+              <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+                <li>Developed responsive e-commerce UIs using <strong>Angular 8+</strong>, <strong>TypeScript</strong>, <strong>HTML5</strong>, and <strong>CSS3</strong>, enhancing checkout flow efficiency.</li>
+                <li>Deployed modular <strong>Spring Boot microservices</strong> with <strong>Spring Cloud</strong> and <strong>JWT/OAuth2</strong> for secure order and payment systems.</li>
+                <li>Integrated <strong>Hibernate ORM</strong> and <strong>MongoDB Atlas</strong> for scalable data persistence across customer and product modules.</li>
+                <li>Containerized applications and deployed to <strong>Azure Kubernetes Service (AKS)</strong> with <strong>CI/CD pipelines</strong> via Jenkins and GitLab.</li>
+                <li>Designed <strong>Azure cloud-native microservices</strong> using <strong>Service Bus</strong> and <strong>Application Gateway</strong> to support 500K+ monthly users.</li>
+                <li>Implemented <strong>NgRx</strong> and <strong>RxJS</strong> for state management and asynchronous operations, reducing redundant API calls and improving responsiveness.</li>
+                <li>Enhanced transaction reliability by integrating <strong>Spring Cloud Eureka</strong> for service discovery and <strong>Ribbon</strong> for intelligent load balancing.</li>
+              </ul>
+            </li>
 
-    <!-- Graduate Teaching Assistant -->
-    <li class="timeline-item">
-      <img src=".\assets\images\exp-edu\unt.png" alt="UNT Logo" class="timeline-logo">
-      <h4 class="h4 timeline-item-title">Graduate Teaching Assistant</h4>
-      <span>Aug 2023 – May 2024 | University of North Texas, Denton, Texas</span>
-      <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-        <li>Collaborated with Professor <strong>Dr. Yuan Li</strong> on teaching and course development for the <strong>Algorithms</strong> course.</li>
-        <li>Assisted with delivering lectures and conducting classes for 260 students over two semesters.</li>
-        <li>Contributed to the creation of course materials and management of grading. Provided support for student inquiries and problem-solving.</li>
-      </ul>
-    </li>
+            <!-- Holland Square Group -->
+            <li class="timeline-item">
+              <img src="./assets/images/exp-edu/Holland_Square_Group_Logo.jpg" alt="Holland Square Group Logo" class="timeline-logo">
+              <h4 class="h4 timeline-item-title">Java Full Stack Developer</h4>
+              <span>Holland Square Group</span><span>June 2018 – Nov 2019 </span>
+              <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+                <li>Built scalable <strong>Spring Boot microservices</strong> with <strong>Spring Security</strong> and <strong>RESTful APIs</strong> for enterprise web solutions.</li>
+                <li>Implemented <strong>Kafka</strong> with <strong>Zookeeper</strong> for distributed, high-throughput message processing across microservices.</li>
+                <li>Optimized backend performance using <strong>Spring AOP</strong>, <strong>Spring Cache</strong>, and <strong>Oracle JDBC</strong> for transaction-heavy systems.</li>
+                <li>Developed <strong>AngularJS</strong> front-end and integrated automation tests with <strong>Selenium WebDriver</strong> and <strong>Cucumber</strong>.</li>
+                <li>Deployed cloud-native containers on <strong>Azure Kubernetes Service</strong> using <strong>Docker</strong> and automated pipelines via <strong>Jenkins</strong>.</li>
+                <li>Integrated <strong>Swagger/OpenAPI</strong> documentation for REST endpoints, enabling seamless collaboration between front-end and backend teams.</li>
+                <li>Performed <strong>load testing</strong> with <strong>JMeter</strong> and optimized <strong>SQL stored procedures</strong> to boost query execution efficiency by 25%.</li>
+              </ul>
+            </li>
 
-    <!-- Cognizant Full Stack Developer -->
-    <li class="timeline-item">
-      <img src=".\assets\images\exp-edu\cognizant.png" alt="Cognizant Logo" class="timeline-logo">
-      <h4 class="h4 timeline-item-title">Programmer Analyst</h4>
-      
-      <span>Jan 2020 – June 2022 | Cognizant, Chennai</span>
-      <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-        <li>Developed scalable microservices using <strong>Spring Boot</strong>, improving modularity and deployment speed.</li>
-        <li>Designed secure, high-performance REST APIs with <strong>Spring Data JPA</strong>.</li>
-        <li>Migrated legacy monoliths to <strong>microservices</strong>, reducing deployment time by 30%.</li>
-        <li>Built resilient APIs with <strong>Hystrix</strong> and <strong>Feign</strong>, enabling fault tolerance and fallback mechanisms.</li>
-        <li>Automated business workflows with <strong>Spring Batch</strong> for efficient data processing.</li>
-        <li>Implemented CI/CD pipelines with <strong>GitLab CI</strong>, <strong>Jenkins</strong>, and <strong>Git</strong>.</li>
-        <li>Optimized database performance (<strong>Oracle</strong>/<strong>MySQL</strong>) through query tuning, indexing, and schema design.</li>
-        <li>Improved <strong>Kafka</strong> consumer performance with optimized partitioning and concurrency handling.</li>
-        <li>Practiced TDD with <strong>JUnit</strong> and <strong>Mockito</strong>, maintaining 80%+ unit test coverage.</li>
-        <li>Secured applications using <strong>Spring Security</strong> with role-based access control.</li>
-        <li>Monitored production systems using <strong>Kibana</strong> and <strong>Grafana</strong>.</li>
-        <li>Collaborated in <strong>Agile</strong> teams, participating in grooming, backlog refinement, and story discussions.</li>
-      </ul>
-    </li>
+            <!-- Aspire Systems -->
+            <li class="timeline-item">
+              <img src="./assets/images/exp-edu/AspireSystems.jpg" alt="Aspire Systems Logo" class="timeline-logo">
+              <h4 class="h4 timeline-item-title">Java Developer</h4>
+              <span>Aspire Systems</span><span>Mar 2017 – May 2018</span>
+              <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
+                <li>Developed enterprise <strong>RESTful services</strong> using <strong>Spring Boot</strong> and <strong>Spring MVC</strong>, enhancing integration between client and backend.</li>
+                <li>Implemented <strong>Spring Security</strong> with role-based authentication and migrated legacy <strong>SOAP APIs</strong> to RESTful endpoints.</li>
+                <li>Leveraged <strong>Hibernate ORM</strong> and <strong>JPA</strong> with <strong>Oracle</strong> for optimized data mapping and transaction handling.</li>
+                <li>Automated builds using <strong>Maven</strong> and validated code with <strong>JUnit</strong> to maintain development consistency.</li>
+                <li>Designed UML diagrams and deployed applications on <strong>WebLogic Server</strong> within multi-tier architecture for production readiness.</li>
+                <li>Created <strong>REST endpoints</strong> for customer data synchronization across distributed systems, improving data accuracy by 20%.</li>
+                <li>Configured <strong>Spring Cloud microservices</strong> with centralized configuration management and fault tolerance for reliable system communication.</li>
+              </ul>
+            </li>
 
-        <!-- Uniq Intern -->
-    <li class="timeline-item">
-      <img src=".\assets\images\exp-edu\uniq.jpeg" alt="Uniq Logo" class="timeline-logo">
-      <h4 class="h4 timeline-item-title">Web Development Intern</h4>
-      
-      <span>Jan 2019 – Dec 2019 | Uniq Technologies, Chennai</span>
-      <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-        <li>Assisted in the design and development of <strong>enterprise-grade web applications</strong>, contributing to technology-enabled business transformation.</li>
-        <li>Built responsive, user-focused applications using <strong>HTML5, CSS3, JavaScript, and Bootstrap</strong>, ensuring scalability, branding alignment, and performance optimization.</li>
-        <li>Supported application <strong>integration with hosting environments</strong>, implemented optimization practices, and developed basic <strong>e-commerce workflows</strong> to address client needs.</li>
-        <li>Collaborated with <strong>cross-functional teams</strong> to gather requirements, iterate solutions, and participate in the full <strong>software development lifecycle (SDLC)</strong>, gaining exposure to enterprise IT practices.</li>
-      </ul>
-    </li>
+          </ul>
+        </section>
+      </article>
 
-  </ol>
+      <!-- Standalone TECHNICAL SKILLS article -->
+      <article class="technical-skills" data-page="technical skills">
 
-</section>
+        <section class="skills-section">
 
-<section class="timeline">
+          <!-- Languages & Frameworks -->
+          <h3>Languages & Frameworks</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/java.png" alt="Java"><span>Java (8,17)</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/python.png" alt="Python"><span>Python</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/html-css-js.png" alt="CSS3"><span>HTML5/CSS3/JS</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/react.png" alt="React.js"><span>React.js</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/angular.png" alt="Angular.js"><span>Angular.js</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/bootstrap.png" alt="Bootstrap"><span>Bootstrap</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/vuejs.jpeg" alt="Vue.js"><span>Vue.js</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/nodejs.png" alt="Node.js"><span>Node.js</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/expressjs.jpeg" alt="Express.js"><span>Express.js</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/tailwind.png" alt="Tailwind CSS"><span>Tailwind CSS</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/json.png" alt="JSON"><span>JSON</span></div>
+          </div>
 
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="people-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Leadership & Campus Involvement</h3>
-  </div>
+          <!-- Backend & APIs -->
+          <h3>Backend & APIs</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/microservices.png" alt="Microservices"><span>Microservices Architecture</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/spring_boot.png" alt="Spring Boot"><span>Spring Boot</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/hibernate.png" alt="Hibernate"><span>Spring Data JPA / Hibernate</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/rest.png" alt="REST API"><span>RESTful APIs</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/graphql.png" alt="GraphQL"><span>GraphQL</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/soap.png" alt="SOAP APIs"><span>SOAP APIs</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/servlets-jsp.png" alt="servlets-jsp"><span>Servelts/JSP</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/jersey.png" alt="Jersey"><span>Jersey</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/swagger.png" alt="Swagger"><span>Swagger/OpenAPI</span></div>
+          </div>
 
-  <ol class="timeline-list">
+          <!-- Databases -->
+          <h3>Databases</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/oracle.png" alt="Oracle"><span>OracleDB</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/mysql.png" alt="MySQL"><span>MySQL</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/plsql.jpeg" alt="PL/SQL"><span>PL/SQL</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/postgresql.png" alt="PostgreSQL"><span>PostgreSQL</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/db2.png" alt="DB2"><span>DB2</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/mongodb.png" alt="MongoDB"><span>MongoDB</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/zookeeper.png" alt="Zookeeper"><span>Zookeeper</span></div>
+          </div>
 
-    <!-- UNT Dining and Catering Student Coordinator -->
-    <li class="timeline-item">
-      <img src=".\assets\images\exp-edu\unt.png" alt="UNT Logo" class="timeline-logo">
-      <h4 class="h4 timeline-item-title">Student Coordinator</h4>
-      <span>Sept 2022 – July 2023 | UNT Dining & Catering</span>
-      <ul class="timeline-text" style="list-style-type: disc; padding-left: 20px;">
-        <li>Led a team of 28 students in planning and executing campus events, ensuring smooth operations and high attendee satisfaction.</li>
-        <li>Coordinated logistics, catering, and volunteer schedules for large-scale events, enhancing efficiency and engagement.</li>
-        <li>Collaborated with multiple departments to organize successful dining and community programs.</li>
-      </ul>
-    </li>
-  </ol>
-</section>
+          <!-- Security -->
+          <h3>Security</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/spring-security.png" alt="Spring Security"><span>Spring Security</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/oauth.jpeg" alt="Oauth2"><span>Oauth 2.0</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/jwt.png" alt="JWT"><span>JWT</span></div>
+          </div>
 
+          <!-- Messaging & Event Processing -->
+          <h3>Messaging & Event Processing</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/kafka.png" alt="Kafka"><span>Kafka (Partitioning, Concurrency)</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/rabbitmq.png" alt="RabbitMQ"><span>RabbitMQ</span></div>
+          </div>
+
+          <!-- Testing & QA -->
+          <h3>Testing & QA</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/junit.png" alt="JUnit"><span>JUnit</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/mockito.png" alt="Mockito"><span>Mockito</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/selenium.png" alt="Selenium"><span>Selenium</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/jmeter.png" alt="Jmeter"><span>Jmeter</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/cucumber.png" alt="Cucumber"><span>Cucumber</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/protractor.png" alt="Protractor"><span>Proctractor</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/jasmine.png" alt="Jasmine"><span>Jasmine</span></div>
+
+          </div>
+
+          <!-- CI/CD & Cloud/Containers -->
+          <h3>CI/CD & Cloud/Containers</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/aws.png" alt="AWS"><span>AWS</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/azure.png" alt="Azure"><span>Azure</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/jenkins.png" alt="Jenkins"><span>Jenkins</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/docker.png" alt="Docker"><span>Docker</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/ant.png" alt="Apache ANT"><span>Apache ANT</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/gitlab-travis.jpg" alt="Gitlab CI/ Travis CI"><span>Gitlab CI / Travis CI</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/bitbucket.png" alt="Bitbucket"><span>Bitbucket</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/svn.png" alt="Subversion"><span>Subversion</span></div>
+             <div class="skill-card"><img src="./assets/images/tools/sonqrqube.png" alt="SonarQube"><span>SonarQube</span></div>
+
+          </div>
+
+          <!-- Version Control & Build Tools -->
+          <h3>Version Control & Build Tools</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/git.png" alt="Git"><span>Git / GitHub</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/maven.png" alt="Maven"><span>Maven</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/gradle.jpeg" alt="Gradle"><span>Gradle</span></div>
+
+          </div>
+
+          <!-- Monitoring & Logging -->
+          <h3>Monitoring & Logging</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/kibana.png" alt="Kibana"><span>Kibana</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/grafana.png" alt="Grafana"><span>Grafana</span></div>
+          </div>
+
+          <!-- Project Management & Methodologies -->
+          <h3>Project Management & Methodologies</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/jira.png" alt="JIRA"><span>JIRA</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/servicenow.png" alt="ServiceNow"><span>ServiceNow</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/agile.png" alt="Agile"><span>Agile (Scrum, Grooming, Backlog)</span></div>
+          </div>
+
+          <!-- Tools -->
+          <h3>Tools</h3>
+          <div class="skills-container">
+            <div class="skill-card"><img src="./assets/images/tools/copilot.png" alt="Copilot"><span>Copilot</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/postman.png" alt="Postman"><span>Postman</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/intellij.png" alt="IntelliJ IDEA"><span>IntelliJ</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/eclipse.png" alt="Eclipse"><span>Eclipse</span></div>
+            <div class="skill-card"><img src="./assets/images/tools/visual_studio_code.png" alt="VS Code"><span>VS Code</span></div>
+          </div>
+        </section>
+        <style>
+          .skills-section {
+            margin-top: 40px;
+            font-family: 'Helvetica', sans-serif;
+          }
+
+          .skills-section h3 {
+            margin-top: 30px;
+            color: var(--orange-yellow-crayola);
+            text-align: left;
+            font-size: 1.5rem;
+            font-weight: 600;
+          }
+
+          .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: flex-start;
+            margin-top: 20px;
+          }
+
+          .skill-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 120px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            text-align: center;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+          }
+
+          .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+          }
+
+          .skill-card img {
+            width: 35px;
+            height: 35px;
+            margin-bottom: 10px;
+          }
+
+          .skill-card span {
+            font-weight: 700;
+            font-size: 13px;
+            color: #000000;
+            text-transform: capitalize;
+          }
+
+          .blog-post-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+          }
+
+          .blog-post-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+          }
+        </style>
+      </article>
+
+      <!-- #EDUCATION -->
+      <article class="education" data-page="education">
         <header>
-          <h2 class="h2 article-title">Technical Skills</h2>
+          <h2 class="h2 article-title">Education</h2>
         </header>
 
-<section class="skills-content">
-    <ul class="tech-skills-list">
+        <section class="timeline">
 
-      <li>
-        <strong>Languages & Frameworks:</strong> 
-        Java (8, 17), Python, Spring Boot, Spring Data JPA, Hibernate
-      </li>
+          <div class="certifications">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="school-outline"></ion-icon>
+              </div>
+              <h3 class="h3">Education</h3>
+            </div>
+          </div>
 
-      <li>
-        <strong>Backend Technologies:</strong> 
-        Microservices Architecture, RESTful APIs, Feign, Hystrix, Swagger
-      </li>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <div class="timeline-header">
+                <img src="./assets/images/exp-edu/unt.png" alt="University of North Texas Logo" class="timeline-logo">
+                <div>
+                  <h4 class="h4 timeline-item-title">University of North Texas</h4>
+                </div>
+              </div>
+              <p class="timeline-text">Master's Degree in Computer Science</p>
+            </li>
 
-      <li>
-        <strong>Frontend Technologies:</strong> 
-        React 18, Angular 17, HTML5, CSS3, JavaScript ES6, XML
-      </li>
+            <li class="timeline-item">
+              <div class="timeline-header">
+                <img src="./assets/images/exp-edu/mlrec.jpg" alt="Malla Reddy Engineering College for Women Logo" class="timeline-logo">
+                <div>
+                  <h4 class="h4 timeline-item-title">Malla Reddy Engineering College for Women</h4>
+                </div>
+              </div>
+              <p class="timeline-text">Bachelor's Degree in Computer Science</p>
+            </li>
+          </ol>
 
-
-      <li>
-        <strong>Database Management:</strong> 
-        OracleDB, MySQL, PostgreSQL, MongoDB
-      </li>
-
-      <li>
-        <strong>Security:</strong> 
-        Spring Security, OAuth2, JWT, Role-Based Access Control
-      </li>
-
-      <li>
-        <strong>Testing Frameworks & Practices:</strong> 
-        JUnit, Mockito, Test-Driven Development (TDD)
-      </li>
-
-      <li>
-        <strong>CI/CD & Cloud/Containerization:</strong> 
-        GitLab CI, Jenkins, Docker, AWS (EC2, S3, IAM, RDS, VPC)
-      </li>
-            <li>
-        <strong>Messaging, Streaming & Event Processing:</strong> 
-        Kafka (optimized partitioning, concurrency handling)
-      </li>
-
-      <li>
-        <strong>Version Control & Build Tools:</strong> 
-        Git, GitHub, Maven
-      </li>
-
-      <li>
-        <strong>Monitoring & Logging:</strong> 
-        Kibana, Grafana
-      </li>
-
-      <li>
-        <strong>Issue Tracking & Service Management:</strong> 
-        JIRA, ServiceNow
-      </li>
-
-      <li>
-        <strong>Methodologies:</strong> 
-        Agile (Scrum, grooming, backlog refinement, story discussions)
-      </li>
-
-    </ul>
-  </section>
+        </section>
       </article>
 
+      <!-- CONTACT -->
+      <article class="contact" data-page="contact">
 
-      <!--
-        - #EDUCATION
-      -->
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
 
- <article class="education" data-page="education">
+        <!-- Contact Info -->
+        <section class="contact-info">
+          <ul class="contacts-list">
 
- <header>
-  <h2 class="h2 article-title">Education</h2>
-</header>
+            <li class="contact-item">
+              <div class="contact-icon"><ion-icon name="person-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Name</p>
+                <p class="contact-link">Akhila Bollapalli</p>
+              </div>
+            </li>
 
-<section class="timeline">
+            <li class="contact-item">
+              <div class="contact-icon"><ion-icon name="call-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+                <a href="tel:+12018566556" class="contact-link">+1 (201) 856-6556</a>
+              </div>
+            </li>
 
-  <!-- Education -->
-  <div class="certifications">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="school-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Education</h3>
-  </div>
-  </div>
+            <li class="contact-item">
+              <div class="contact-icon"><ion-icon name="mail-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <a href="mailto:akhilarb2@gmail.com" class="contact-link" id="emailText">akhilarb2@gmail.com</a>
+                  <button class="copy-btn" onclick="copyEmail()">Copy</button>
+                </div>
+              </div>
+            </li>
 
- <ol class="timeline-list">
-  <li class="timeline-item">
-    <div class="timeline-header">
-      <img src=".\assets\images\exp-edu\unt.png" alt="University of North Texas Logo" class="timeline-logo">
-      <div>
-        <h4 class="h4 timeline-item-title">University of North Texas</h4>
-        <span>Aug 2022 – May 2024</span>
-      </div>
-    </div>
-    <p class="timeline-text">Master's Degree in Computer Science</p>
-  </li>
+            <script>
+              function copyEmail() {
+                const email = document.getElementById("emailText").innerText;
+                navigator.clipboard.writeText(email).then(() => {
+                  const tooltip = document.createElement("span");
+                  tooltip.innerText = "Copied!";
+                  tooltip.classList.add("tooltip");
+                  document.body.appendChild(tooltip);
+                  setTimeout(() => tooltip.remove(), 1200);
+                });
+              }
+            </script>
 
-  <li class="timeline-item">
-    <div class="timeline-header">
-      <img src=".\assets\images\exp-edu\sathyabama.png" alt="Sathyabama Institute Logo" class="timeline-logo">
-      <div>
-        <h4 class="h4 timeline-item-title">Sathyabama Institute of Science and Technology</h4>
-        <span>June 2016 – May 2020</span>
-      </div>
-    </div>
-    <p class="timeline-text">Bachelor's Degree in Computer Science</p>
-  </li>
-</ol>
+            <li class="contact-item">
+              <div class="contact-icon"><ion-icon name="location-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Address</p>
+                <address>Dallas, Texas</address>
+              </div>
+            </li>
 
-<!-- Other Courses -->
-<div class="certifications">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="school-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Other Courses</h3>
-  </div>
+          </ul>
+        </section>
 
-  <ol class="timeline-list">
-    <li class="timeline-item">
-      <div class="timeline-header">
-        <img src=".\assets\images\exp-edu\ibm.png" alt="IBM Logo" class="timeline-logo">
-        <div>
-          <h4 class="h4 timeline-item-title">IBM Cyber Security Specialization</h4>
-          <span>Jan 2019 – Dec 2019</span>
-        </div>
-      </div>
-      <p class="timeline-text">
-        Completed a 1-year specialization course in 
-        <strong>Information Security Fundamentals</strong> at 
-        Sathyabama Institute of Science and Technology.  
-        <a href="./assets/images/exp-edu/workshop.jpeg" target="_blank" style="text-decoration: none;">View Credentials</a>
-      </p>
-    </li>
-  </ol>
-</div>
+        <!-- Social Buttons -->
+        <ul class="social-list">
+          <li class="social-item white-bg">
+            <a href="https://github.com/akhilabollapalli" target="_blank" class="social-link" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
 
-
-<!-- Certifications -->
-<div class="certifications">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="ribbon-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Certifications</h3>
-  </div>
-
- <ol class="timeline-list">
-  <li class="timeline-item">
-    <div class="timeline-header">
-      <img src=".\assets\images\tools\aws.png" alt="AWS Logo" class="timeline-logo">
-      <div>
-        <h4 class="h4 timeline-item-title">AWS Cloud Practitioner</h4>
-        <span>Issued Apr 2024</span>
-      </div>
-    </div>
-    <p class="timeline-text">
-      <a href="https://www.credly.com/badges/bb60eb00-03de-44fb-a5fb-62cfd1fa1cb5/public_url" target="_blank" style="text-decoration: none;" > View Credentials on Credly </a>
-    </p>
-  </li>
-</ol>
-
-</div>
-
-<!-- Workshops -->
-<div class="workshops">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="people-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Workshops</h3>
-  </div>
-
-  <ol class="timeline-list">
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Webinar on 'Cyber Security in Industry' </h4>
-      <span>March 2022</span>
-      <p class="timeline-text">
-        Speaker for IEEE Student Branch workshop at Sathyabama Institute of Science and 
-        Technology: IAM, IVM, GRC, SOC 2, and security practices.
-        <a href=".\assets\images\exp-edu\workshop.jpeg" target="_blank" style="text-decoration: none;" >View Credentials</a>
-      </p>
-    </li>
-        </ol>
-</div>
-
-</section>
-
-
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/b-akhila-440b302a3" target="_blank" class="social-link" aria-label="LinkedIn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+        </ul>
       </article>
 
+    </div> <!-- Closing any unclosed div before main -->
 
+  </main> <!-- Closing the <main> tag -->
 
+  <script>
+    const navigationLinks = document.querySelectorAll("[data-nav-link]");
+    const pages = document.querySelectorAll("[data-page]");
 
+    navigationLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        const targetPage = link.textContent.trim().toLowerCase();
 
-      <!--
-        - #BLOG
-      -->
-<article class="projects" data-page="projects">
+        // Hide all pages and remove active class from nav links
+        pages.forEach(page => page.classList.remove("active"));
+        navigationLinks.forEach(nav => nav.classList.remove("active"));
 
-  <header>
-    <h2 class="h2 article-title">Projects</h2>
-  </header>
+        // Show the target page and mark the clicked link as active
+        const pageToShow = document.querySelector(`[data-page="${targetPage}"]`);
+        if (pageToShow) pageToShow.classList.add("active");
+        link.classList.add("active");
 
-  <section class="blog-posts">
-    <ul class="blog-posts-list">
-
-      <!-- Project 1 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-ecommerce.png" alt="E-Commerce Application" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot</p>
-              <span class="dot"></span>
-              <time datetime="2024-03-10">Mar 10, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">E-Commerce Application</h3>
-            <p class="blog-text">
-              A fully functional Spring Boot e-commerce backend with cart, checkout, authentication, and product APIs.
-            </p>
-          </div>
-        </a>
-      </li>
-
-      <!-- Project 2 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-book.png" alt="Book Repository Application" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot</p>
-              <span class="dot"></span>
-              <time datetime="2024-04-01">Apr 01, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">Book Repository Application</h3>
-            <p class="blog-text">
-              A RESTful service to manage books, with CRUD operations and search functionality using Spring Data JPA.
-            </p>
-          </div>
-        </a>
-      </li>
-
-      <!-- Project 3 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-blog.png" alt="Blog Platform" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot</p>
-              <span class="dot"></span>
-              <time datetime="2024-04-15">Apr 15, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">Blog Platform</h3>
-            <p class="blog-text">
-              A blogging platform built with Spring Boot, supporting user roles, posts, and comment moderation.
-            </p>
-          </div>
-        </a>
-      </li>
-
-      <!-- Project 4 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-patient.png" alt="Patient Management Microservices" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot + Microservices</p>
-              <span class="dot"></span>
-              <time datetime="2024-05-05">May 05, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">Patient Management System</h3>
-            <p class="blog-text">
-              A microservices-based healthcare system managing patients, appointments, and medical records.
-            </p>
-          </div>
-        </a>
-      </li>
-
-      <!-- Project 5 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-restaurant.png" alt="Restaurant Review App" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot</p>
-              <span class="dot"></span>
-              <time datetime="2024-05-20">May 20, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">Restaurant Review App</h3>
-            <p class="blog-text">
-              A review platform where users can rate restaurants, leave feedback, and explore popular dining spots.
-            </p>
-          </div>
-        </a>
-      </li>
-
-      <!-- Project 6 -->
-      <li class="blog-post-item">
-        <a href="#">
-          <figure class="blog-banner-box">
-            <img src=".\assets\images\projects\project-sales.png" alt="Product Sales Application" loading="lazy">
-          </figure>
-          <div class="blog-content">
-            <div class="blog-meta">
-              <p class="blog-category">Spring Boot</p>
-              <span class="dot"></span>
-              <time datetime="2024-06-01">Jun 01, 2024</time>
-            </div>
-            <h3 class="h3 blog-item-title">Product Sales Dashboard</h3>
-            <p class="blog-text">
-              A dashboard application that tracks product inventory, sales analytics, and user transactions.
-            </p>
-          </div>
-        </a>
-      </li>
-
-    </ul>
-  </section>
-
-</article>
-
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-<article class="contact" data-page="contact">
-
-  <header>
-    <h2 class="h2 article-title">Contact</h2>
-  </header>
-
-  <!-- Contact Info -->
-  <section class="contact-info">
-    <ul class="contacts-list">
-
-      
-
-      <li class="contact-item">
-        <div class="contact-icon"><ion-icon name="person-outline"></ion-icon></div>
-        <div class="contact-info">
-          <p class="contact-title">Name</p>
-          <p class="contact-link">Nitin Narayanan Nair</p>
-        </div>
-      </li>
-
-      <li class="contact-item">
-        <div class="contact-icon"><ion-icon name="call-outline"></ion-icon></div>
-        <div class="contact-info">
-          <p class="contact-title">Phone</p>
-          <a href="tel:+19403316746" class="contact-link">+1 (940)-331-6746</a>
-        </div>
-      </li>
-
-<li class="contact-item">
-  <div class="contact-icon"><ion-icon name="mail-outline"></ion-icon></div>
-  <div class="contact-info">
-    <p class="contact-title">Email</p>
-    <div style="display: flex; align-items: center; gap: 10px;">
-      <a href="mailto:kokkoorinitin@gmail.com" class="contact-link" id="emailText">kokkoorinitin@gmail.com</a>
-      <button class="copy-btn" onclick="copyEmail()">Copy</button>
-    </div>
-  </div>
-</li>
-
-<script>
-function copyEmail() {
-  const email = document.getElementById("emailText").innerText;
-  navigator.clipboard.writeText(email).then(() => {
-    const tooltip = document.createElement("span");
-    tooltip.innerText = "Copied!";
-    tooltip.classList.add("tooltip");
-    document.body.appendChild(tooltip);
-    setTimeout(() => tooltip.remove(), 1200);
-  });
-}
-
-</script>
-
-
-      <li class="contact-item">
-        <div class="contact-icon"><ion-icon name="location-outline"></ion-icon></div>
-        <div class="contact-info">
-          <p class="contact-title">Address</p>
-          <address>Dallas, TX</address>
-        </div>
-      </li>
-
-    </ul>
-
-
-
-  </section>
-
-  <!-- Social Buttons -->
- <ul class="social-list">
-      <li class="social-item white-bg">
-        <a href="https://github.com/nitinnarayanan" target="_blank" class="social-link" aria-label="GitHub">
-          <ion-icon name="logo-github"></ion-icon>
-        </a>
-      </li>
-
-    <li class="social-item">
-    <a href="www.linkedin.com/in/nitin-n-nair" target="_blank" class="social-link" aria-label="LinkedIn">
-      <ion-icon name="logo-linkedin"></ion-icon>
-    </a>
-  </li>
-  <li class="social-item">
-    <a href="https://www.instagram.com/nitin_narayanan_nair" target="_blank" class="social-link" aria-label="Instagram">
-      <ion-icon name="logo-instagram"></ion-icon>
-    </a>
-  </li>
-
-</ul>
-
-</article>
-
-
-<article class="emptypage1" data-page="emptypage1">
-  <header>
-      <h2 class="h2 article-title">Inkem anloke ikkada</h2>
-  </header>
-</article>
-
-<article class="emptypage2" data-page="emptypage2">
-  <header>
-      <h2 class="h2 article-title">Ikkada kuda</h2>
-  </header>
-</article>
-
-
-</div> <!-- Closing any unclosed div before main -->
-
-</main> <!-- Closing the <main> tag -->
-<script>
-  const navigationLinks = document.querySelectorAll("[data-nav-link]");
-  const pages = document.querySelectorAll("[data-page]");
-
-  navigationLinks.forEach(link => {
-    link.addEventListener("click", () => {
-      const targetPage = link.textContent.trim().toLowerCase();
-
-      // Hide all pages and remove active class from nav links
-      pages.forEach(page => page.classList.remove("active"));
-      navigationLinks.forEach(nav => nav.classList.remove("active"));
-
-      // Show the target page and mark the clicked link as active
-      const pageToShow = document.querySelector(`[data-page="${targetPage}"]`);
-      if (pageToShow) pageToShow.classList.add("active");
-      link.classList.add("active");
-
-      // Scroll to top
-      window.scrollTo(0, 0);
+        // Scroll to top
+        window.scrollTo(0, 0);
+      });
     });
-  });
-</script>
+  </script>
 
-</body> <!-- Closing the body tag -->
+  <!-- Keep icon scripts inside body -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
-<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-
-
-</html> <!-- Closing the html tag -->
+</body>
+</html>
